@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261203-002619-f5o1",
+      "title": "Alpha Thug",
+      "commanders": [
+        "Alpha Thug"
+      ],
+      "guild": {
+        "id": "E474909C-23BC-EF11-8467-122223FBD123",
+        "name": "Dodge Right Sorry",
+        "tag": "LEFT"
+      },
+      "dateStart": "2026-12-02T13:26:19.000Z",
+      "dateEnd": "2026-12-02T14:27:17.865Z",
+      "dateLabel": "12/3/2026, 12:26:19 AM - 12/3/2026, 1:27:17 AM",
+      "url": "https://newguygwlogs.github.io/RooLogs/?report=20261203-002619-f5o1",
+      "publishedBy": "newguygwlogs",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 19,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 20,
+        "avgEnemySize": 28
+      }
+    },
+    {
       "id": "20261202-001407-d8s3",
       "title": "Alpha Thug",
       "commanders": [
