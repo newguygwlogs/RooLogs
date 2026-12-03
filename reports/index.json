@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261204-000221-7az7",
+      "title": "Furry Fluffy Fur",
+      "commanders": [
+        "Furry Fluffy Fur"
+      ],
+      "guild": {
+        "id": "D7F29084-A69C-F111-BB1F-12683E7B69EB",
+        "name": "Downsize",
+        "tag": "XXV"
+      },
+      "dateStart": "2026-12-03T13:02:21.000Z",
+      "dateEnd": "2026-12-03T14:12:08.045Z",
+      "dateLabel": "12/4/2026, 12:02:21 AM - 12/4/2026, 1:12:08 AM",
+      "url": "https://newguygwlogs.github.io/RooLogs/?report=20261204-000221-7az7",
+      "publishedBy": "newguygwlogs",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 6,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 15,
+        "avgEnemySize": 16
+      }
+    },
+    {
       "id": "20261203-002619-f5o1",
       "title": "Alpha Thug",
       "commanders": [
