@@ -5,9 +5,38 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.31.0"
+    "version": "3.35.0"
   },
   "entries": [
+    {
+      "id": "20261210-001141-evox",
+      "title": "Furry Fluffy Fur",
+      "commanders": [
+        "Furry Fluffy Fur"
+      ],
+      "guild": {
+        "id": "D7F29084-A69C-F111-BB1F-12683E7B69EB",
+        "name": "Downsize",
+        "tag": "XXV"
+      },
+      "dateStart": "2026-12-09T13:11:41.000Z",
+      "dateEnd": "2026-12-09T14:33:16.815Z",
+      "dateLabel": "12/10/2026, 12:11:41 AM - 12/10/2026, 1:33:16 AM",
+      "url": "https://newguygwlogs.github.io/RooLogs/?report=20261210-001141-evox",
+      "publishedBy": "newguygwlogs",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 6,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 19,
+        "avgEnemySize": 36
+      }
+    },
     {
       "id": "20261208-001906-ny6b",
       "title": "Alpha Thug",
