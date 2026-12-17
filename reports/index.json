@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261218-001430-h7zr",
+      "title": "Alpha Thug",
+      "commanders": [
+        "Alpha Thug"
+      ],
+      "guild": {
+        "id": "616AB971-5376-EE11-8465-0228F2FB5E53",
+        "name": "Oóo",
+        "tag": "Roo"
+      },
+      "dateStart": "2026-12-17T13:14:30.000Z",
+      "dateEnd": "2026-12-17T14:25:17.445Z",
+      "dateLabel": "12/18/2026, 12:14:30 AM - 12/18/2026, 1:25:17 AM",
+      "url": "https://newguygwlogs.github.io/RooLogs/?report=20261218-001430-h7zr",
+      "publishedBy": "newguygwlogs",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 13,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 18,
+        "avgEnemySize": 22
+      }
+    },
+    {
       "id": "20261214-001715-57le",
       "title": "Furry Fluffy Fur",
       "commanders": [
