@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261220-000619-glaa",
+      "title": "Alpha Thug",
+      "commanders": [
+        "Alpha Thug"
+      ],
+      "guild": {
+        "id": "616AB971-5376-EE11-8465-0228F2FB5E53",
+        "name": "Oóo",
+        "tag": "Roo"
+      },
+      "dateStart": "2026-12-19T13:06:19.000Z",
+      "dateEnd": "2026-12-19T14:29:27.336Z",
+      "dateLabel": "12/20/2026, 12:06:19 AM - 12/20/2026, 1:29:27 AM",
+      "url": "https://newguygwlogs.github.io/RooLogs/?report=20261220-000619-glaa",
+      "publishedBy": "newguygwlogs",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 16,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 26,
+        "avgEnemySize": 33
+      }
+    },
+    {
       "id": "20261218-001430-h7zr",
       "title": "Alpha Thug",
       "commanders": [
