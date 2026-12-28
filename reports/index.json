@@ -9,6 +9,36 @@
   },
   "entries": [
     {
+      "id": "20261228-235431-dlb7",
+      "title": "Alpha Thug, Mofo Mafia",
+      "commanders": [
+        "Alpha Thug",
+        "Mofo Mafia"
+      ],
+      "guild": {
+        "id": "E474909C-23BC-EF11-8467-122223FBD123",
+        "name": "Dodge Right Sorry",
+        "tag": "LEFT"
+      },
+      "dateStart": "2026-12-28T12:54:31.000Z",
+      "dateEnd": "2026-12-28T13:55:14.615Z",
+      "dateLabel": "12/28/2026, 11:54:31 PM - 12/29/2026, 12:55:14 AM",
+      "url": "https://newguygwlogs.github.io/RooLogs/?report=20261228-235431-dlb7",
+      "publishedBy": "newguygwlogs",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 19,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 15,
+        "avgEnemySize": 32
+      }
+    },
+    {
       "id": "20261228-001607-4ab1",
       "title": "Furry Fluffy Fur",
       "commanders": [
