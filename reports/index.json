@@ -5,9 +5,38 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.37.0"
+    "version": "3.37.1"
   },
   "entries": [
+    {
+      "id": "20261229-235935-tc3x",
+      "title": "Furry Fluffy Fur",
+      "commanders": [
+        "Furry Fluffy Fur"
+      ],
+      "guild": {
+        "id": "D7F29084-A69C-F111-BB1F-12683E7B69EB",
+        "name": "Downsize",
+        "tag": "XXV"
+      },
+      "dateStart": "2026-12-29T12:59:35.000Z",
+      "dateEnd": "2026-12-29T14:11:38.984Z",
+      "dateLabel": "12/29/2026, 11:59:35 PM - 12/30/2026, 1:11:38 AM",
+      "url": "https://newguygwlogs.github.io/RooLogs/?report=20261229-235935-tc3x",
+      "publishedBy": "newguygwlogs",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 24,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 17,
+        "avgEnemySize": 28
+      }
+    },
     {
       "id": "20261228-235431-dlb7",
       "title": "Alpha Thug, Mofo Mafia",
