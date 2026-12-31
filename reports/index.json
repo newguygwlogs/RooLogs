@@ -5,9 +5,38 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.37.1"
+    "version": "3.38.0"
   },
   "entries": [
+    {
+      "id": "20270101-001751-tmjq",
+      "title": "Furry Fluffy Fur",
+      "commanders": [
+        "Furry Fluffy Fur"
+      ],
+      "guild": {
+        "id": "D7F29084-A69C-F111-BB1F-12683E7B69EB",
+        "name": "Downsize",
+        "tag": "XXV"
+      },
+      "dateStart": "2026-12-31T13:17:51.000Z",
+      "dateEnd": "2026-12-31T14:21:10.053Z",
+      "dateLabel": "1/1/2027, 12:17:51 AM - 1/1/2027, 1:21:10 AM",
+      "url": "https://newguygwlogs.github.io/RooLogs/?report=20270101-001751-tmjq",
+      "publishedBy": "newguygwlogs",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 5,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 18,
+        "avgEnemySize": 34
+      }
+    },
     {
       "id": "20261229-235935-tc3x",
       "title": "Furry Fluffy Fur",
